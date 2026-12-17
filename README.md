@@ -44,7 +44,17 @@ stay unchanged.
 `modal_skydive_grounding.py` (run via GitHub Actions in the private
 modal-gpu-experiments repo, T4) ranks element crops from a real agent
 screenshot against text queries with CLIP, as a vision-grounding
-alternative to DOM text matching. Results below once run.
+alternative to DOM text matching. Ran 17 Dec 2026
+([Actions run 49942953669](https://github.com/NafiGit/modal-gpu-experiments/actions/runs/49942953669),
+Tesla T4, function total 8.1s, model load 7.1s, inference 0.96s for
+4 queries x 2 crops; whole workflow ~1m54s, a few cents at T4 rates):
+"Alan Turing link" → Alan Turing p=1.0; "Ada Lovelace link" → Ada
+Lovelace p=0.9997; "the first search result" → Alan Turing p=0.56
+(correct, weak); "a red delete button" → Ada Lovelace p=0.87 (wrong —
+no delete button on that page; CLIP always picks something, so vision
+grounding needs a presence gate, same lesson as Jev Box + Noul).
+DOM text matching remains faster (~0ms, exact) when labels exist;
+CLIP is the fallback for icon-only/unlabelled UI.
 
 ## Honest limits vs Skydive
 

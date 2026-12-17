@@ -1,0 +1,24 @@
+[
+ {
+  "i": 0,
+  "tag": "a",
+  "type": "",
+  "label": "Alan Turing",
+  "x": 118,
+  "y": 229,
+  "w": 107,
+  "h": 27,
+  "visible": true
+ },
+ {
+  "i": 1,
+  "tag": "a",
+  "type": "",
+  "label": "Ada Lovelace",
+  "x": 125,
+  "y": 374,
+  "w": 122,
+  "h": 27,
+  "visible": true
+ }
+]
